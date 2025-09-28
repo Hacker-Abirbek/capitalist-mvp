@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitalist MVP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <button id="themeToggle" onclick="toggleTheme()">🌙</button>
+    <div class="social-bar">
+        <a href="https://www.instagram.com/abir_ceek__/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/pabirbek" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://github.com/Hacker-Abirbek" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+    <div id="landing" class="card fade-in">
+        <h1>🚀 Capitalist</h1>
+        <p>Startup Founders & Investorsni bog'laydigan platforma.</p>
+        <input type="email" id="email" placeholder="Emailingizni yozing">
+        <button onclick="joinWaitlist()">Join Waitlist</button>
+    </div>
+    <div id="waitlist" class="card hidden fade-in">
+        <h2>📋 Sizning navbatingiz</h2>
+        <p>Joyingiz: <span id="position">#0</span></p>
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p>Referral link: <span id="refLink"></span></p>
+        <button onclick="goOnboarding()">Davom etish ➡️</button>
+    </div>
+    <div id="onboarding" class="card hidden fade-in">
+        <h2>🙋 Siz kimsiz?</h2>
+        <button onclick="goDealfeed()">Founder</button>
+        <button onclick="goDealfeed()">Investor</button>
+    </div>
+    <div id="dealfeed" class="card hidden fade-in">
+        <h2>💡 Startuplar</h2>
+        <div class="startup">
+            <h3>🚀 EcoApp</h3>
+            <p>Atrof-muhit uchun eko ilova.</p>
+            <button onclick="requestIntro('EcoApp')">Request Intro</button>
+        </div>
+        <div class="startup">
+            <h3>💳 FinTechly</h3>
+            <p>Moliyaviy texnologiya startupi.</p>
+            <button onclick="requestIntro('FinTechly')">Request Intro</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
